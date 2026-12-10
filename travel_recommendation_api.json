@@ -2,23 +2,23 @@
   "countries": [
     {
       "id": 1,
-      "name": "Australia",
+      "name": "Japan",
       "cities": [
         {
-          "name": "Sydney, Australia",
-          "imageUrl": "images/country.jpeg",
-          "description": "A vibrant harbour city known for the Sydney Opera House, Harbour Bridge, and scenic coastal walks."
+          "name": "Tokyo, Japan",
+          "imageUrl": "images/country1.jpeg",
+          "description": "A dynamic blend of ultramodern skyscrapers, neon-lit streets, and iconic views of Mount Fuji."
         }
       ]
     },
     {
       "id": 2,
-      "name": "Japan",
+      "name": "Australia",
       "cities": [
         {
-          "name": "Tokyo, Japan",
-          "imageUrl": "images/country.jpeg",
-          "description": "A dynamic blend of ultramodern skyscrapers, neon-lit streets, and historic shrines."
+          "name": "Sydney, Australia",
+          "imageUrl": "images/country2.jpeg",
+          "description": "A vibrant harbour city known for the Sydney Opera House, Harbour Bridge, and scenic coastal walks."
         }
       ]
     }
@@ -26,29 +26,29 @@
   "temples": [
     {
       "id": 1,
-      "name": "Angkor Wat, Cambodia",
-      "imageUrl": "images/temple.jpeg",
-      "description": "The largest religious monument in the world, renowned for its intricate Khmer architecture."
+      "name": "Taj Mahal, India",
+      "imageUrl": "images/temple1.jpeg",
+      "description": "An iconic white marble monument and architectural masterpiece in Agra."
     },
     {
       "id": 2,
-      "name": "Taj Mahal, India",
-      "imageUrl": "images/temple.jpeg",
-      "description": "An iconic white marble mausoleum and architectural masterpiece in Agra."
+      "name": "Angkor Wat, Cambodia",
+      "imageUrl": "images/temple2.jpeg",
+      "description": "The largest religious monument in the world, renowned for its intricate Khmer architecture."
     }
   ],
   "beaches": [
     {
       "id": 1,
       "name": "Bora Bora, French Polynesia",
-      "imageUrl": "images/beach.jpeg",
-      "description": "Famous for its crystal-clear turquoise lagoon, coral reefs, and overwater bungalows."
+      "imageUrl": "images/beach1.jpeg",
+      "description": "Famous for its crystal-clear turquoise lagoon, white sandy beaches, and overwater bungalows."
     },
     {
       "id": 2,
       "name": "Copacabana Beach, Brazil",
-      "imageUrl": "images/beach.jpeg",
-      "description": "A world-famous crescent beach in Rio de Janeiro offering golden sands and lively culture."
+      "imageUrl": "images/beach2.jpeg",
+      "description": "A world-famous crescent beach in Rio de Janeiro offering golden sands and lively coastal culture."
     }
   ]
 }
