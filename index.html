@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Wanderlust - Travel Recommendations</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Navbar with 6 elements: 1. Brand, 2. Home, 3. About Us, 4. Contact Us, 5. Search Input, 6. Search/Reset Buttons -->
+  <nav class="navbar">
+    <div class="nav-brand">Wanderlust</div>
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="about.html">About Us</a></li>
+      <li><a href="contact.html">Contact Us</a></li>
+    </ul>
+    <div class="nav-search">
+      <input type="text" id="searchInput" placeholder="Enter a destination or keyword (e.g., beach, temple, country)">
+      <button id="btnSearch">Search</button>
+      <button id="btnClear">Clear</button>
+    </div>
+  </nav>
+
+  <!-- Hero / Home Introduction -->
+  <header class="hero">
+    <div class="hero-content">
+      <h1>EXPLORE DREAM DESTINATIONS</h1>
+      <p>Discover breathtaking beaches, ancient temples, and vibrant countries tailored to your next great adventure. Use the search bar above to find curated recommendations.</p>
+      <a href="#results" class="btn-book">Book Now</a>
+    </div>
+
+    <!-- Search Results Container -->
+    <div id="results" class="results-container"></div>
+  </header>
+
+  <script src="travel.js"></script>
+</body>
+</html>
